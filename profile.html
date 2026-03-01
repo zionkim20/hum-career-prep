@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria Rodriguez — House Manager Profile | HUM</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            terra: { clay: '#A67C64', light: 'rgba(166, 124, 100, 0.1)', hover: '#956E58' },
+            forest: '#1A3635',
+            sage: { DEFAULT: '#687E75', light: '#C8D5C8', dark: '#4A5E55', mist: '#F4F7F4' },
+            hum: { charcoal: '#2C2C2C', body: '#454545', gray: '#5A5A5A', sand: '#E8E2DB', cream: '#F8F6F3', white: '#FEFDFB' },
+            success: '#5A8A6A',
+            warning: '#C4944A',
+          },
+          fontFamily: {
+            display: ['DM Serif Display', 'Georgia', 'serif'],
+            sans: ['DM Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          boxShadow: {
+            'hum-sm': '0 1px 3px rgba(44, 44, 44, 0.04)',
+            'hum-md': '0 4px 12px rgba(44, 44, 44, 0.06)',
+            'hum-lg': '0 8px 24px rgba(44, 44, 44, 0.08)',
+            'hum-xl': '0 12px 32px rgba(44, 44, 44, 0.10)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'DM Sans', sans-serif; background: #FAF8F5; }
+    .font-display { font-family: 'DM Serif Display', Georgia, serif; }
+    @keyframes fadeSlideIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-entrance { animation: fadeSlideIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; }
+    .delay-1 { animation-delay: 0.1s; } .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; } .delay-4 { animation-delay: 0.4s; }
+    .delay-5 { animation-delay: 0.5s; } .delay-6 { animation-delay: 0.6s; }
+    .delay-7 { animation-delay: 0.7s; }
+  </style>
+</head>
+<body class="min-h-screen text-hum-body">
+
+  <!-- Top Navigation -->
+  <nav class="border-b border-hum-sand/60 bg-hum-white/80 backdrop-blur-md sticky top-0 z-50 animate-entrance">
+    <div class="max-w-2xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-full bg-forest flex items-center justify-center">
+          <span class="text-white text-xs font-semibold tracking-wide">H</span>
+        </div>
+        <span class="font-display text-hum-charcoal text-lg">HUM</span>
+      </div>
+      <a href="#" class="text-sm text-terra-clay hover:text-terra-hover font-medium transition-colors">Create Your Profile</a>
+    </div>
+  </nav>
+
+  <main class="max-w-2xl mx-auto px-6 pt-8 pb-20">
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- PROFILE HERO -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="animate-entrance delay-1">
+      <div class="bg-hum-white border border-hum-sand/80 rounded-2xl overflow-hidden shadow-hum-md">
+
+        <!-- Top band -->
+        <div class="h-20 bg-gradient-to-r from-forest via-forest to-[#243f3e] relative">
+          <div class="absolute inset-0 opacity-[0.06]" style="background: radial-gradient(circle at 80% 50%, #A67C64, transparent 60%);"></div>
+        </div>
+
+        <!-- Photo + Name -->
+        <div class="px-6 sm:px-8 pb-6 -mt-12 relative">
+          <div class="flex flex-col sm:flex-row sm:items-end gap-4 sm:gap-5">
+            <!-- Photo -->
+            <div class="w-24 h-24 rounded-2xl bg-terra-clay/10 border-4 border-hum-white shadow-hum-lg flex items-center justify-center overflow-hidden flex-shrink-0">
+              <span class="text-terra-clay text-2xl font-display">MR</span>
+              <!-- Replace with: <img src="photo.jpg" alt="Maria Rodriguez" class="w-full h-full object-cover"> -->
+            </div>
+
+            <div class="flex-1 min-w-0 pb-1">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <h1 class="font-display text-hum-charcoal text-2xl leading-tight">Maria Rodriguez</h1>
+                  <p class="text-hum-gray text-[15px] mt-0.5">House Manager · Household Operations</p>
+                </div>
+                <!-- HUM Verified badge -->
+                <div class="flex items-center gap-1.5 bg-forest/5 border border-forest/15 rounded-full px-3 py-1.5 flex-shrink-0">
+                  <svg class="w-3.5 h-3.5 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                  <span class="text-[10px] font-semibold text-forest uppercase tracking-wider">HUM Prepped</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Info Badges -->
+          <div class="flex flex-wrap gap-2 mt-5">
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-hum-body bg-hum-cream rounded-lg px-3 py-2">
+              <svg class="w-3.5 h-3.5 text-hum-gray" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Miami, FL
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-hum-body bg-hum-cream rounded-lg px-3 py-2">
+              <svg class="w-3.5 h-3.5 text-hum-gray" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              4 years experience
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-hum-body bg-hum-cream rounded-lg px-3 py-2">
+              <svg class="w-3.5 h-3.5 text-hum-gray" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              Available now
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-hum-body bg-hum-cream rounded-lg px-3 py-2">
+              <svg class="w-3.5 h-3.5 text-hum-gray" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              Full-time or part-time
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-hum-body bg-hum-cream rounded-lg px-3 py-2">
+              <svg class="w-3.5 h-3.5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              Valid license · Own car
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- ABOUT -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="mt-4 animate-entrance delay-2">
+      <div class="bg-hum-white border border-hum-sand/80 rounded-2xl px-6 sm:px-8 py-6 shadow-hum-sm">
+        <p class="text-[10px] font-semibold text-hum-gray uppercase tracking-wider mb-3">About Maria</p>
+        <p class="text-[15px] text-hum-body leading-[1.8]">
+          Maria has spent the last four years managing childcare, household schedules, and daily logistics
+          for families in Miami. She's the kind of person who keeps the whole house running on time —
+          coordinating school pickups, managing meal prep for a family of five, and handling
+          vendors and appointments without being asked twice.
+        </p>
+        <p class="text-[15px] text-hum-body leading-[1.8] mt-3">
+          What sets Maria apart is her ability to anticipate needs. Families she's worked with say she doesn't
+          wait for instructions — she notices what's coming up and handles it proactively. She communicates
+          clearly, keeps parents informed without over-reporting, and builds routines that the whole family
+          can rely on.
+        </p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- EXPERIENCE -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="mt-4 animate-entrance delay-3">
+      <div class="bg-hum-white border border-hum-sand/80 rounded-2xl px-6 sm:px-8 py-6 shadow-hum-sm">
+        <p class="text-[10px] font-semibold text-hum-gray uppercase tracking-wider mb-4">Experience</p>
+        <div class="space-y-4">
+          <div class="flex gap-4">
+            <div class="w-10 h-10 rounded-lg bg-terra-light flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-terra-clay" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <p class="text-sm font-semibold text-hum-charcoal">Nanny & Household Support</p>
+                  <p class="text-xs text-hum-gray">Private Family — Miami, FL</p>
+                </div>
+                <span class="text-xs text-hum-gray whitespace-nowrap">3 years</span>
+              </div>
+              <p class="text-sm text-hum-body mt-1.5 leading-relaxed">
+                Managed daily operations for a family of 5. Schedule coordination, meal planning for children
+                with dietary restrictions, school logistics, vendor coordination, and household organization.
+              </p>
+            </div>
+          </div>
+
+          <div class="border-t border-hum-sand/60"></div>
+
+          <div class="flex gap-4">
+            <div class="w-10 h-10 rounded-lg bg-terra-light flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-terra-clay" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <p class="text-sm font-semibold text-hum-charcoal">Childcare Provider</p>
+                  <p class="text-xs text-hum-gray">Private Family — Coral Gables, FL</p>
+                </div>
+                <span class="text-xs text-hum-gray whitespace-nowrap">1 year</span>
+              </div>
+              <p class="text-sm text-hum-body mt-1.5 leading-relaxed">
+                Full-time childcare for two children (ages 2 and 5). Morning routines, educational activities,
+                meal preparation, and coordination with parents on developmental milestones.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- SKILLS & CAPABILITIES -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="mt-4 animate-entrance delay-4">
+      <div class="bg-hum-white border border-hum-sand/80 rounded-2xl px-6 sm:px-8 py-6 shadow-hum-sm">
+        <p class="text-[10px] font-semibold text-hum-gray uppercase tracking-wider mb-4">Skills & Capabilities</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Schedule Management</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Meal Planning & Prep</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Childcare</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Vendor Coordination</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Household Organization</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Grocery & Restocking</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Errands & Logistics</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Light Cleaning</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Laundry & Wardrobe</span>
+          <span class="text-xs font-medium text-hum-charcoal bg-hum-cream rounded-full px-3.5 py-1.5">Pet Care (Dogs)</span>
+        </div>
+
+        <!-- Capability highlights — mapped from HUM's 9 categories -->
+        <div class="mt-5 pt-5 border-t border-hum-sand/60">
+          <p class="text-[10px] font-semibold text-hum-gray uppercase tracking-wider mb-3">Capability Highlights</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div class="flex items-start gap-2.5 bg-hum-cream/50 rounded-lg px-3.5 py-2.5">
+              <svg class="w-4 h-4 text-success flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4"/></svg>
+              <div>
+                <p class="text-xs font-semibold text-hum-charcoal">Meal Planning</p>
+                <p class="text-[11px] text-hum-gray">Plans and preps weekly meals, dietary accommodations</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-2.5 bg-hum-cream/50 rounded-lg px-3.5 py-2.5">
+              <svg class="w-4 h-4 text-success flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4"/></svg>
+              <div>
+                <p class="text-xs font-semibold text-hum-charcoal">Childcare</p>
+                <p class="text-[11px] text-hum-gray">Ages 2-12, routines, school coordination</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-2.5 bg-hum-cream/50 rounded-lg px-3.5 py-2.5">
+              <svg class="w-4 h-4 text-success flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4"/></svg>
+              <div>
+                <p class="text-xs font-semibold text-hum-charcoal">Organization</p>
+                <p class="text-[11px] text-hum-gray">Pantry systems, closets, seasonal rotation</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-2.5 bg-hum-cream/50 rounded-lg px-3.5 py-2.5">
+              <svg class="w-4 h-4 text-success flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4"/></svg>
+              <div>
+                <p class="text-xs font-semibold text-hum-charcoal">Household Operations</p>
+                <p class="text-[11px] text-hum-gray">Vendor coordination, scheduling, daily logistics</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- WHAT DRIVES MARIA -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="mt-4 animate-entrance delay-5">
+      <div class="bg-hum-white border border-hum-sand/80 rounded-2xl px-6 sm:px-8 py-6 shadow-hum-sm">
+        <p class="text-[10px] font-semibold text-hum-gray uppercase tracking-wider mb-3">What Drives Maria</p>
+        <p class="text-[15px] text-hum-body leading-[1.8] italic">
+          "I love the feeling of a home running smoothly — when the family walks in and everything's
+          handled, the fridge is stocked, the schedule is organized, and they can just be present with
+          each other. That's what I do best: I take the mental load off so families can focus on what matters."
+        </p>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- TRUST SIGNALS ROW -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="mt-4 animate-entrance delay-5">
+      <div class="grid grid-cols-3 gap-3">
+        <!-- References -->
+        <div class="bg-hum-white border border-hum-sand/80 rounded-xl px-4 py-4 text-center shadow-hum-sm">
+          <div class="w-9 h-9 rounded-full bg-success/10 flex items-center justify-center mx-auto mb-2">
+            <svg class="w-4.5 h-4.5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="text-sm font-semibold text-hum-charcoal">3 references</p>
+          <p class="text-[10px] text-success font-medium">Ready & confirmed</p>
+        </div>
+
+        <!-- Background Check -->
+        <div class="bg-hum-white border border-hum-sand/80 rounded-xl px-4 py-4 text-center shadow-hum-sm">
+          <div class="w-9 h-9 rounded-full bg-success/10 flex items-center justify-center mx-auto mb-2">
+            <svg class="w-4.5 h-4.5 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <p class="text-sm font-semibold text-hum-charcoal">Background</p>
+          <p class="text-[10px] text-success font-medium">Check ready</p>
+        </div>
+
+        <!-- Prep Status -->
+        <div class="bg-hum-white border border-hum-sand/80 rounded-xl px-4 py-4 text-center shadow-hum-sm">
+          <div class="w-9 h-9 rounded-full bg-terra-light flex items-center justify-center mx-auto mb-2">
+            <span class="text-terra-clay text-sm font-bold">8/8</span>
+          </div>
+          <p class="text-sm font-semibold text-hum-charcoal">Career prep</p>
+          <p class="text-[10px] text-terra-clay font-medium">Fully prepped</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- CERTIFICATIONS -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="mt-4 animate-entrance delay-6">
+      <div class="bg-hum-white border border-hum-sand/80 rounded-2xl px-6 sm:px-8 py-6 shadow-hum-sm">
+        <p class="text-[10px] font-semibold text-hum-gray uppercase tracking-wider mb-3">Certifications & Clearances</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="inline-flex items-center gap-1.5 text-xs font-medium text-success bg-success/5 border border-success/15 rounded-full px-3 py-1.5">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            CPR / First Aid
+          </span>
+          <span class="inline-flex items-center gap-1.5 text-xs font-medium text-success bg-success/5 border border-success/15 rounded-full px-3 py-1.5">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            Valid Driver's License
+          </span>
+          <span class="inline-flex items-center gap-1.5 text-xs font-medium text-success bg-success/5 border border-success/15 rounded-full px-3 py-1.5">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+            Background Check Ready
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- WORK PREFERENCES -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="mt-4 animate-entrance delay-6">
+      <div class="bg-hum-white border border-hum-sand/80 rounded-2xl px-6 sm:px-8 py-6 shadow-hum-sm">
+        <p class="text-[10px] font-semibold text-hum-gray uppercase tracking-wider mb-4">Work Preferences</p>
+        <div class="grid grid-cols-2 gap-y-3 gap-x-6">
+          <div>
+            <p class="text-[11px] text-hum-gray">Schedule</p>
+            <p class="text-sm font-medium text-hum-charcoal">Full-time or part-time</p>
+          </div>
+          <div>
+            <p class="text-[11px] text-hum-gray">Arrangement</p>
+            <p class="text-sm font-medium text-hum-charcoal">Live-out</p>
+          </div>
+          <div>
+            <p class="text-[11px] text-hum-gray">Travel</p>
+            <p class="text-sm font-medium text-hum-charcoal">Open to occasional travel</p>
+          </div>
+          <div>
+            <p class="text-[11px] text-hum-gray">Pets</p>
+            <p class="text-sm font-medium text-hum-charcoal">Dog-friendly</p>
+          </div>
+          <div>
+            <p class="text-[11px] text-hum-gray">Languages</p>
+            <p class="text-sm font-medium text-hum-charcoal">English, Spanish</p>
+          </div>
+          <div>
+            <p class="text-[11px] text-hum-gray">Start date</p>
+            <p class="text-sm font-medium text-hum-charcoal">Available immediately</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <!-- CTA FOOTER -->
+    <!-- ═══════════════════════════════════════════════════════════════ -->
+    <div class="mt-6 animate-entrance delay-7">
+      <div class="bg-forest rounded-2xl px-6 sm:px-8 py-7 text-center">
+        <p class="text-xs font-semibold text-terra-clay uppercase tracking-wider mb-1">Looking to hire?</p>
+        <h2 class="font-display text-hum-white text-xl">Interested in Maria?</h2>
+        <p class="text-sm text-hum-white/60 mt-2 max-w-md mx-auto">
+          Maria's profile is managed through HUM. If you'd like to learn more or schedule an introduction, we'll connect you directly.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mt-5">
+          <button class="w-full sm:w-auto bg-terra-clay hover:bg-terra-hover text-white font-semibold text-sm px-8 py-3 rounded-full transition-colors">
+            Request an Introduction
+          </button>
+          <button class="w-full sm:w-auto bg-hum-white/10 hover:bg-hum-white/20 text-white font-medium text-sm px-8 py-3 rounded-full transition-colors border border-hum-white/20">
+            Browse More Talent
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile owner banner -->
+    <div class="mt-4 animate-entrance delay-7">
+      <div class="bg-terra-light/50 border border-terra-clay/15 rounded-xl px-5 py-4">
+        <div class="flex items-center justify-between gap-4">
+          <div>
+            <p class="text-sm font-medium text-hum-charcoal">This is your profile, Maria</p>
+            <p class="text-xs text-hum-gray mt-0.5">Share this link with families and include it in your applications.</p>
+          </div>
+          <button onclick="copyProfileLink(this)" class="text-xs font-semibold text-terra-clay hover:text-terra-hover px-3 py-1.5 border border-terra-clay/30 rounded-full transition-all whitespace-nowrap flex-shrink-0">
+            Copy Link
+          </button>
+        </div>
+        <div class="mt-2 bg-hum-white/80 rounded-lg px-3 py-2">
+          <p class="text-xs text-sage-dark font-mono">hum.house/p/maria-rodriguez</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center text-xs text-hum-gray mt-6">
+      Profile powered by <strong>HUM</strong> · Helping household professionals build careers
+    </p>
+
+  </main>
+
+  <script>
+    function copyProfileLink(btn) {
+      navigator.clipboard.writeText('hum.house/p/maria-rodriguez').then(() => {
+        const original = btn.innerText;
+        btn.innerText = 'Copied!';
+        btn.style.background = '#5A8A6A';
+        btn.style.color = 'white';
+        btn.style.borderColor = '#5A8A6A';
+        setTimeout(() => {
+          btn.innerText = original;
+          btn.style.background = '';
+          btn.style.color = '';
+          btn.style.borderColor = '';
+        }, 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>

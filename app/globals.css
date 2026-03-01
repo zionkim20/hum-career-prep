@@ -1,0 +1,296 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #faf8f5;
+}
+
+.font-display {
+  font-family: "DM Serif Display", Georgia, serif;
+}
+
+/* ─── Checklist item transitions ─── */
+.checklist-item {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.checklist-item:not(.completed):hover {
+  transform: translateY(-2px);
+}
+
+/* ─── Step circle states ─── */
+.step-circle-completed {
+  background: #5a8a6a;
+  border-color: #5a8a6a;
+}
+.step-circle-active {
+  background: #a67c64;
+  border-color: #a67c64;
+  animation: pulse-ring 2s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(166, 124, 100, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(166, 124, 100, 0);
+  }
+}
+
+/* ─── Progress bar ─── */
+.progress-fill {
+  transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.progress-glow {
+  transition: box-shadow 1.2s cubic-bezier(0.16, 1, 0.3, 1),
+              width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ─── Expand/collapse — uses JS-measured height for smooth animation ─── */
+.expand-content {
+  overflow: hidden;
+  transition: max-height 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  opacity: 0;
+  max-height: 0;
+}
+.expand-content.open {
+  opacity: 1;
+}
+
+/* ─── Diana message bubble ─── */
+.ava-message {
+  position: relative;
+}
+.ava-message::before {
+  content: "";
+  position: absolute;
+  left: 24px;
+  top: -8px;
+  width: 16px;
+  height: 16px;
+  background: rgba(166, 124, 100, 0.08);
+  border: 1px solid rgba(166, 124, 100, 0.15);
+  transform: rotate(45deg);
+  border-bottom: none;
+  border-right: none;
+}
+
+/* ─── Entrance animations ─── */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-entrance {
+  animation: fadeSlideIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+.animate-fade {
+  animation: fadeIn 0.8s ease forwards;
+  opacity: 0;
+}
+.animate-count {
+  animation: countUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+/* Animation delays (staggered entrance: 50-80ms apart) */
+.delay-1 { animation-delay: 0.05s; }
+.delay-2 { animation-delay: 0.12s; }
+.delay-3 { animation-delay: 0.2s; }
+.delay-4 { animation-delay: 0.28s; }
+.delay-5 { animation-delay: 0.36s; }
+.delay-6 { animation-delay: 0.44s; }
+.delay-7 { animation-delay: 0.52s; }
+.delay-8 { animation-delay: 0.6s; }
+.delay-9 { animation-delay: 0.68s; }
+.delay-10 { animation-delay: 0.76s; }
+.delay-11 { animation-delay: 0.84s; }
+.delay-12 { animation-delay: 0.92s; }
+.delay-13 { animation-delay: 1.0s; }
+.delay-14 { animation-delay: 1.08s; }
+.delay-15 { animation-delay: 1.16s; }
+
+/* ─── Skill arrow hover ─── */
+.skill-arrow {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+.skill-row:hover .skill-arrow {
+  transform: translateX(3px);
+}
+
+/* ─── Insider tag with shimmer on hover ─── */
+.insider-tag {
+  background: linear-gradient(135deg, #1a3635 0%, #2a4a49 100%);
+  color: #f8f6f3;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+  overflow: hidden;
+}
+.insider-tag svg {
+  width: 10px;
+  height: 10px;
+}
+.insider-tag::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+  transition: left 0.4s ease;
+}
+.insider-tag:hover::after {
+  left: 100%;
+}
+
+/* ─── Milestone divider ─── */
+.milestone-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+}
+.milestone-divider::before,
+.milestone-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #e8e2db, transparent);
+}
+
+/* ─── Copy button feedback ─── */
+.copy-btn.copied {
+  background: #5a8a6a;
+  color: white;
+  border-color: #5a8a6a;
+}
+
+/* ─── Toast notification ─── */
+@keyframes toastSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes toastSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(16px) scale(0.95);
+  }
+}
+.toast-enter {
+  animation: toastSlideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.toast-exit {
+  animation: toastSlideOut 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* ─── Confetti animation ─── */
+@keyframes confettiFall {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(120px) rotate(720deg) scale(0.3);
+  }
+}
+.confetti-piece {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  animation: confettiFall 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* ─── Scroll-to-active floating button ─── */
+@keyframes floatBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+.scroll-to-active-btn {
+  animation: floatBounce 2s ease-in-out infinite;
+}
+
+/* ─── Step card left accent borders ─── */
+.step-card-completed {
+  border-left: 3px solid #5a8a6a;
+}
+.step-card-active {
+  border-left: 3px solid #A67C64;
+}
+
+/* ─── Dot grid background texture ─── */
+.dot-grid-bg {
+  background-image: radial-gradient(circle, #e8e2db 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e8e2db;
+  border-radius: 999px;
+}
